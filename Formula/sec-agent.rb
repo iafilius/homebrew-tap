@@ -1,8 +1,8 @@
 class SecAgent < Formula
   desc "macOS Enclave-Bound Session Agent for Encrypted Secrets"
   homepage "https://github.com/iafilius/sec-agent"
-  url "https://github.com/iafilius/sec-agent/releases/download/v2.19.7/sec-agent_v2.19.7_darwin_arm64.tar.gz"
-  sha256 "fed0ade328486f419491fda136061f750ddb7980fc78d3a62c3b4f5c457aed2d"
+  url "https://github.com/iafilius/sec-agent/releases/download/v2.20.0/sec-agent_v2.20.0_darwin_arm64.tar.gz"
+  sha256 "f4a6941630a90d8dd6dc18b0992bfd80b1443ce87624fbaf817b00a11f4cad56"
   license "GPL-3.0-or-later"
 
   depends_on :macos
